@@ -1,32 +1,69 @@
-# Spotifyorb-Hello-Kitty-One-Made-By-Naina-
+# 🎵 SpotifyOrb
 
+### Your Music. Your Desktop. Your Style.
 
-[Spotify] link download https://drive.google.com/drive/folders/1i0bGQfQTbkfr7Ke1UOh31g4drA_9EFdx?usp=sharing
-Hello Kitty Spotify Weight UI 
-# Spotify Weight for Windows 10 & 11
-**Global Updated Version**
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-blue?style=for-the-badge&logo=windows" />
+  <img src="https://img.shields.io/badge/Spotify-Integration-1DB954?style=for-the-badge&logo=spotify" />
+  <img src="https://img.shields.io/badge/Status-Development-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Made%20By-EA%20Services-purple?style=for-the-badge" />
+</p>
 
-Features:
-- Spotify API integration with SoundFlacer.
-- Option to enter your official Spotify Client ID.
-- Updated support for Windows 10 and Windows 11.
+<p align="center">
+  A modern, lightweight desktop music companion with customizable widgets and a clean, glass-inspired interface.
+</p>
 
-### Installation Guide
+---
 
-1. Create a folder named `Dist` (or choose any name you prefer).
-2. Download the `.exe` file and place it inside the folder.
-3. Run the executable as Administrator.
+## ✨ About
 
-### Startup Verification (Optional)
+**SpotifyOrb** is a customizable Windows desktop companion designed to bring your music and personal widgets together in one beautiful experience.
 
-To check whether the application is running on startup:
+Inspired by modern macOS and iOS design, SpotifyOrb focuses on simplicity, customization, and performance.
 
-1. Open **Task Manager**.
-2. Navigate to the **Startup Apps** section.
-3. Check whether Spotify Weight is enabled for startup.
+No unnecessary clutter. Just useful features, a clean interface, and a desktop experience that feels your own.
 
-### Accessing Settings
+## 🚀 Features
 
-You can access the settings through the hidden icons arrow in your Windows taskbar.
+- 🎵 Spotify Integration
+- 🖥️ Modern Windows Desktop Experience
+- 🪟 Floating Desktop Widgets
+- 🎨 Fully Customizable Dashboard
+- 🕒 Clock and Calendar Widgets
+- 🖼️ Personal Photo Widget
+- 🔗 Custom Desktop Shortcuts
+- 💎 Glass-Inspired UI
+- ⚡ Lightweight and Performance Focused
+- ⚙️ Customizable Settings
+- 🔔 System Tray Integration
 
-The **Hello Kitty icon** represents Spotify Weight ORB (Spotifly ORB). Click it to access the settings.
+## 📸 Preview
+
+<p align="center">
+  <i>Screenshots and application previews coming soon.</i>
+</p>
+
+## 💻 Supported Platforms
+
+- Windows 10
+- Windows 11
+
+## 📥 Installation
+
+1. Visit the [Releases](../../releases) page.
+2. Download the latest SpotifyOrb release.
+3. Extract the downloaded files if required.
+4. Run the application.
+5. Configure your dashboard and Spotify integration.
+
+## 🎧 Spotify Client ID Setup
+
+SpotifyOrb may require your own Spotify Client ID to connect with Spotify services.
+
+### Step 1 — Create a Spotify Developer App
+
+Open the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard/).
+
+Log in and select **Create App**.
+
+### Step 2 — Configure Your
