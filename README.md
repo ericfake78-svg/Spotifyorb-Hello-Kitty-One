@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-blue?style=for-the-badge&logo=windows" />
   <img src="https://img.shields.io/badge/Spotify-Integration-1DB954?style=for-the-badge&logo=spotify" />
   <img src="https://img.shields.io/badge/Status-Development-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Made%20By-EA%20Services-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Made%20By-PRAGATI%20& ERIC-purple?style=for-the-badge" />
 </p>
 
 <p align="center">
